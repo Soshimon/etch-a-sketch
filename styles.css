@@ -1,0 +1,17 @@
+#container {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+div {
+    flex: 1;
+    display: flex;
+    border: 2px solid;
+
+}
