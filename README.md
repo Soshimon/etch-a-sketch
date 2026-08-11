@@ -1,0 +1,1 @@
+This project is to flex my current DOM manipulation skills
