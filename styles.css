@@ -19,5 +19,6 @@ html, body {
 div {
     flex: 1;
     display: flex;
+    border: 1px solid;
 }
 
