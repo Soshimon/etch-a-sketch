@@ -6,8 +6,16 @@ for (let i = 1; i < 17; i++) {
     let div = document.createElement("div");
     for (let j = 1; j < 17; j++) {
         let div2 = document.createElement("div");
+        let o = 0;
         div2.addEventListener("mouseover", () => {
-            div2.style.background = "black";
+            let r = Math.floor(Math.random() * 255);
+            let g = Math.floor(Math.random() * 255);
+            let b = Math.floor(Math.random() * 255);
+            if (o < 1){
+                o = o + 0.1;
+            }   
+            div2.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
+            div2.style.opacity = o;
         });
         div.appendChild(div2);
     }
@@ -35,8 +43,16 @@ resizeBtn.addEventListener("click", () => {
             let div = document.createElement("div");
             for (let j = 1; j <= newGridSize; j++) {
                 let div2 = document.createElement("div");
+                let o = 0;
                 div2.addEventListener("mouseover", () => {
-                    div2.style.background = "black";
+                    let r = Math.floor(Math.random() * 255);
+                    let g = Math.floor(Math.random() * 255);
+                    let b = Math.floor(Math.random() * 255);
+                    if (o < 1){
+                        o = o + 0.1;
+                    }   
+                    div2.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
+                    div2.style.opacity = o;
                 });
                 div.appendChild(div2);
             }
